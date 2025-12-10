@@ -1,0 +1,19 @@
+{
+  "name": "prayer-times-tanger",
+  "version": "1.0.0",
+  "description": "Prayer times application for Tanger, Morocco",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'Static site - no build needed'"
+  },
+  "engines": {
+    "node": ">=18.x"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {},
+  "keywords": ["prayer", "islam", "tanger", "morocco"],
+  "author": "Your Name",
+  "license": "MIT"
+}
