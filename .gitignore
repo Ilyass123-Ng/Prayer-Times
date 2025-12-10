@@ -1,18 +1,4 @@
-# IDE
 .idea/
-*.iml
-
-# Node modules
-node_modules/
-
-# Audio files (trop gros)
 *.mp3
-*.wav
-
-# System files
+node_modules/
 .DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local

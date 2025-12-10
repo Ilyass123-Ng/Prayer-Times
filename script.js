@@ -1,5 +1,5 @@
 let prayerTimes = {};
-const adan = new Audio('adan.mp3');
+const adan = new Audio('https://assets.mixkit.co/sfx/preview/mixkit-bells-attention-933.mp3');
 let adanPlayed = false;
 
 function updateClock() {
